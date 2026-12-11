@@ -1,4 +1,4 @@
-# Luis G. Reyes — Executive IT Portfolio
+# Luis G. Reyes 
 
 Responsive React portfolio built with Vite, Tailwind CSS, Framer Motion, Lucide React and React Router.
 
