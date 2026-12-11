@@ -28,8 +28,8 @@ The form validates required fields in the browser and displays sending, success 
 - Replace `public/portrait.jpg` with an approved portrait, keeping the same filename or changing the image path in `src/main.jsx`.
 - Update the professional email and LinkedIn URL in `src/data/content.js`.
 - The current employment date is explicitly marked as copied from the supplied resume and should be confirmed before publication.
-- The downloadable `public/luis-g-reyes-resume.pdf` is a newly generated, sanitized two-page CV. Rebuild it with `python scripts/make_resume.py` after editing the script. It omits residential address, date of birth, civil status, passport and identity numbers. Professional training is not presented as certification.
-- `2x2 ID picture.png` and the original resume are source files only. The original resume is not linked from the website.
+- The downloadable `public/luis-g-reyes-resume.pdf` preserves the six-page layout of the supplied resume. Private header details and phone numbers were removed, and the latest role shows its documented start date.
+- Keep the original resume and portrait source outside `public/`. Review replacements for personal identifiers before updating the downloadable copy.
 
 ## Accessibility and customization
 
