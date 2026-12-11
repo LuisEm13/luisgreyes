@@ -24,7 +24,7 @@ export const expertise = [
 ]
 
 export const experience = [
-  { title:'IT Consultant', company:'Indophil Textile Mills, Inc.', date:'December 2018 — Present*', points:['SAP R/3 first-level maintenance and user support','SAP user training and coordination with global SAP support','Enterprise technology recommendations and database administration','Information security coordination'] },
+  { title:'IT Consultant', company:'Indophil Textile Mills, Inc.', date:'Started December 2018', points:['SAP R/3 first-level maintenance and user support','SAP user training and coordination with global SAP support','Enterprise technology recommendations and database administration','Information security coordination'] },
   { title:'IT Head', company:'Indophil Textile Mills, Inc.', date:'December 2006 — 2018', points:['Led company-wide IT operations, infrastructure and software systems','Prepared annual IT plans and budgets and developed business continuity procedures','Managed IT personnel and administered Oracle and Sybase databases','Led enterprise system migration initiatives'] },
   { title:'Assistant System Manager', company:'Indophil Textile Mills, Inc.', date:'1999 — 2006', points:['Supported IT strategy, infrastructure maintenance and employee training','Prepared application documentation and led database migration projects','Designed Oracle backup procedures in UNIX'] },
   { title:'Senior Systems Analyst / Programmer', company:'Indophil Textile Mills, Inc.', date:'1997 — 1999', points:['Systems analysis and business application development'] },

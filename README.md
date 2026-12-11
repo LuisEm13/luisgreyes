@@ -27,7 +27,7 @@ The form validates required fields in the browser and displays sending, success 
 - Update career, expertise, project and education data in `src/main.jsx`.
 - Replace `public/portrait.jpg` with an approved portrait, keeping the same filename or changing the image path in `src/main.jsx`.
 - Update the professional email and LinkedIn URL in `src/data/content.js`.
-- The current employment date is explicitly marked as copied from the supplied resume and should be confirmed before publication.
+- The Experience section lists the latest role by its documented start date. Confirm current employment before publishing an ongoing date range.
 - The downloadable `public/luis-g-reyes-resume.pdf` preserves the six-page layout of the supplied resume. Private header details and phone numbers were removed, and the latest role shows its documented start date.
 - Keep the original resume and portrait source outside `public/`. Review replacements for personal identifiers before updating the downloadable copy.
 
